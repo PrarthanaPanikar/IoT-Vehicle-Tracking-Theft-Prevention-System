@@ -1,0 +1,2 @@
+# IoT-Vehicle-Tracking-Theft-Prevention-System
+IoT Vehicle Tracking &amp; Theft Prevention System. A simulation-based IoT solution that enables real-time vehicle monitoring, GPS tracking, geofencing, theft detection alerts &amp; dashboard visualization. Built using Python, Flask, GPS simulation, and a modern React-based dashboard to demonstrate intelligent transportation and vehicle security concepts.
